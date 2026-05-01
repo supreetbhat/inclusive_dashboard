@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Inclusive Dashboard</string>
+    <string name="accessibility_lab">Accessibility Lab</string>
+
+    <!-- Inaccessible Card Labels -->
+    <string name="bad_card_title">✘ Inaccessible Concept (Anti-Pattern)</string>
+    <string name="bad_name">Jane Doe</string>
+    <string name="bad_title">UX Designer</string>
+    <string name="bad_location">San Francisco, CA</string>
+
+    <!-- Accessible Card Labels -->
+    <string name="good_card_title">✔ Accessible Concept (Best Practice)</string>
+    <string name="good_name">John Doe</string>
+    <string name="good_title">Senior Developer</string>
+    <string name="good_location">New York, NY</string>
+    <string name="good_follow">Follow</string>
+    <string name="good_profile_description">Profile picture of John Doe</string>
+    <string name="good_group_description">John Doe, Senior Developer, New York City</string>
+</resources>
