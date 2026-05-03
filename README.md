@@ -23,18 +23,18 @@ Whether you're an Android developer just learning about accessibility or a seaso
 
 ## 🔬 Core Comparisons Demonstrated
 
-### 1. 🏷️ Missing vs. Descriptive Labels
+### 1.  Missing vs. Descriptive Labels
 
 **The Problem:** Icon buttons and image views rendered without labels are announced by TalkBack as *"unlabelled"* or by their resource ID — completely useless to a visually impaired user.
 
 **The Fix:** `android:contentDescription`
 
 ```xml
-<!-- ❌ Inaccessible -->
+<!-- Inaccessible -->
 <ImageButton
     android:src="@drawable/ic_settings" />
 
-<!-- ✅ Accessible -->
+<!-- Accessible -->
 <ImageButton
     android:src="@drawable/ic_settings"
     android:contentDescription="@string/settings_button_label" />
@@ -44,26 +44,26 @@ Whether you're an Android developer just learning about accessibility or a seaso
 
 ---
 
-### 2. 🧩 Fragmented vs. Grouped Focus
+### 2.  Fragmented vs. Grouped Focus
 
 **The Problem:** When a user profile card contains separate `TextView` elements for name, role, and status, TalkBack focuses each one individually — forcing users to swipe multiple times to consume what is conceptually a single piece of information.
 
 **The Fix:** Wrap related views in a focusable `ViewGroup`
 
 ```xml
-<!-- ❌ Fragmented: 3 focus stops for one logical unit -->
+<!--  Fragmented: 3 focus stops for one logical unit -->
 <TextView android:text="Jane Doe" />
 <TextView android:text="Senior Engineer" />
-<TextView android:text="🟢 Online" />
+<TextView android:text=" Online" />
 
-<!-- ✅ Grouped: 1 focus stop, reads as a coherent block -->
+<!--  Grouped: 1 focus stop, reads as a coherent block -->
 <LinearLayout
     android:focusable="true"
     android:importantForAccessibility="yes"
     android:contentDescription="Jane Doe, Senior Engineer, Online">
     <TextView android:text="Jane Doe" />
     <TextView android:text="Senior Engineer" />
-    <TextView android:text="🟢 Online" />
+    <TextView android:text=" Online" />
 </LinearLayout>
 ```
 
@@ -71,7 +71,7 @@ Whether you're an Android developer just learning about accessibility or a seaso
 
 ---
 
-### 3. 🔀 Logical Traversal Order
+### 3.  Logical Traversal Order
 
 **The Problem:** TalkBack defaults to a top-to-bottom, left-to-right DOM traversal. In complex dashboard layouts — with floating action buttons, sidebars, or card grids — this default order often produces a disjointed and confusing navigation experience.
 
@@ -98,7 +98,7 @@ Whether you're an Android developer just learning about accessibility or a seaso
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -111,7 +111,7 @@ Whether you're an Android developer just learning about accessibility or a seaso
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
